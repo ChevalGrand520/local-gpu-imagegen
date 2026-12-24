@@ -1,4 +1,6 @@
 # Local GPU Imagegen
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chevalgrand520-local-gpu-imagegen-fb743ba0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chevalgrand520-local-gpu-imagegen-fb743ba0)
+
 
 <!-- mcp-name: io.github.ChevalGrand520/local-gpu-imagegen -->
 
